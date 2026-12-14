@@ -1,0 +1,17 @@
+document.getElementById("date").innerHTML = "Today is " + new Date().toLocaleDateString();
+
+var menuToggle = document.getElementById("menuToggle");
+var navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", function () {
+    navLinks.classList.toggle("open");
+    menuToggle.classList.toggle("active");
+});
+
+var links = navLinks.querySelectorAll("a");
+for (var i = 0; i < links.length; i++) {
+    links[i].addEventListener("click", function () {
+        navLinks.classList.remove("open");
+        menuToggle.classList.remove("active");
+    });
+}
