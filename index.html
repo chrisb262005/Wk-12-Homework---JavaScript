@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    <title>Christian Bonilla's Portfolio</title>
+
+ <script>
+    function toggleMenu() {
+        document.getElementById("navLinks").classList.toggle("open");
+        document.getElementById("menuToggle").classList.toggle("active");
+    }
+
+    var dateBox = document.getElementById("date");
+    if (dateBox) {
+        dateBox.innerHTML = "Today is " + new Date().toLocaleDateString();
+    }
+</script>
+
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<div class="page" id="top">
+
+    <!-- Navigation -->
+    <nav>
+    <button class="menu-toggle" id="menuToggle" onclick="toggleMenu()">&#9776;</button>
+    <ul id="navLinks">
+        <li><a href="#about">About Me</a></li>
+        <li><a href="#illustrations">Illustrations</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+    <!-- Header -->
+    <header>
+        <h1>Christian Bonilla's</h1>
+        <p class="subtitle">Portfolio</p>
+        <p class="welcome">Welcome to my page</p>
+    </header>
+
+    <main>
+
+        <!-- About Me -->
+        <section id="about" class="box about">
+
+            <h2>About Me</h2>
+            <h3>Introduction</h3>
+
+            <p>
+                Hi, My name is Christian Bonilla welcome to my website. I am a student at New York City College of Technology aka City Tech I am interested on creativity and graphic design. My website will show on projects/illustrations.
+            </p>
+
+        </section>
+
+        <!-- Illustrations -->
+        <section id="illustrations">
+
+            <h2 class="section-title">Projects</h2>
+
+            <div class="gallery">
+
+                <div class="gallery-item">
+                    <img src="assets/Basket-of-hope-poster.jpg"
+                         alt="The Basket of Hope poster">
+                    <p>The Basket of Hope</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="assets/donate-for-the-holidays.jpg"
+                         alt="Donate for the Holidays poster">
+                    <p>Donate for the Holidays</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="assets/No-family-should-worry-about-their-next-meal.jpg"
+                         alt="No Family Should Worry About Their Next Meal poster">
+                    <p>No Family Should Worry About Their Next Meal</p>
+                </div>
+
+                <div class="gallery-item">
+                    <img src="assets/helminthophobia.jpg.png"
+                         alt="helminthophobia">
+                    <p>helminthophobia</p>
+                </div>
+
+            </div>
+
+        </section>
+        
+        <!-- Services -->
+        <section id="services">
+
+            <h2 class="section-title">Services</h2>
+
+            <div class="box services">
+
+                <p>
+                    For Services... I offer graphic design, digital illustrations, and posters. If you're interested scroll down to the Contacts section and Contact me.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Contact -->
+        <section id="contact">
+
+            <h2 class="section-title">Contacts</h2>
+
+            <div class="contact-container">
+
+                <div class="contact-info">
+
+                    <h3>Want to work Together?</h3>
+
+                    <p>
+                        Feel free to send a contact here. I would like to hear from you! thanks.
+                    </p>
+
+                    <a href="mailto:your-email@gmail.com">
+                        your-email@gmail.com
+                    </a>
+
+                </div>
+
+                <form class="contact-form" action="https://api.web3forms.com/submit" method="POST">
+
+                 <input type="hidden" name="access_key" value="584c2103-48d8-450b-b676-ae1ee9bf234c">
+
+                    <label for="name">Name</label>
+                     <input type="text" id="name" name="name" required>
+
+                <label for="email">Email Address</label>
+             <input type="email" id="email" name="email" required>
+
+            <label for="phone">Phone Number</label>
+        <input type="tel" id="phone" name="phone">
+
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Submit</button>
+
+</form>
+
+            </div>
+
+        </section>
+
+        <!-- Social Media -->
+        <section id="social">
+
+            <h2 class="section-title">Social Media</h2>
+
+            <div class="social-links">
+                <a href="#">Instagram</a>
+                <a href="#">Facebook</a>
+                <a href="#">X</a>
+                <a href="#">LinkedIn</a>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p id="date"></p>
+        <p>&copy; 2026 Christian Bonilla. All Rights Reserved.</p>
+    </footer>
+
+    <!-- Back to Top -->
+    <a href="#top" class="back-to-top">↑</a>
+
+    <!-- Google Font: Commissioner -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@100..900&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<style>
+    nav .menu-toggle {
+        display: block;
+        margin: 0 auto;
+        background: none;
+        border: none;
+        color: #f4f0ee;
+        font-size: 32px;
+        cursor: pointer;
+        transition: transform 0.3s ease;
+    }
+
+    nav .menu-toggle.active {
+        transform: rotate(90deg);
+    }
+
+    nav ul {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        gap: 12px;
+        max-height: 0;
+        overflow: hidden;
+        opacity: 0;
+        transition: max-height 0.4s ease, opacity 0.3s ease, margin-top 0.3s ease;
+    }
+
+    nav ul.open {
+        max-height: 300px;
+        opacity: 1;
+        margin-top: 12px;
+    }
+</style>
+
+</div>
+
+</body>
+</html>
